@@ -1,0 +1,3 @@
+Welcome to the LearnPythonByReadingCode wiki!
+
+The purpose of this course is to show that Python can be learned by just reading code. What is important is for the student to "execute the code" in their mind while reading it, and in order to do that, the execution model must be explained. That is exactly how this course is started: it starts by explaining the execution model and, while going over the execution model, different syntactical elements of Python are also explained. 
